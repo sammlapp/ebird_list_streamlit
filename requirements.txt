@@ -1,0 +1,5 @@
+streamlit
+pandas
+numpy
+ebird-api==3.4.1
+git+https://github.com/sammlapp/birdnames.git
